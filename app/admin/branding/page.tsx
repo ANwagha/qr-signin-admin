@@ -64,7 +64,7 @@ function BrandingEditor({ company, firstSite }: { company: Company; firstSite: s
     <div className="space-y-6">
       <PageHeader
         title="Branding"
-        subtitle="Your logo and colour on the clock-in screens and gate posters. Your dashboard stays in Musterpass colours."
+        subtitle="Your logo and colour on the clock-in screens and gate posters. Your dashboard stays in Crewroll colours."
       />
 
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
@@ -229,7 +229,7 @@ function BrandingEditor({ company, firstSite }: { company: Company; firstSite: s
                 setHexText(DEFAULT_BRAND_COLOR);
               }}
             >
-              Back to Musterpass defaults
+              Back to Crewroll defaults
             </button>
             <span role="status" className="text-sm text-muted">
               {savedAt ? "Saved. Clock-in screens and posters now use it." : dirty ? "Unsaved changes" : ""}

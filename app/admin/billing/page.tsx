@@ -95,7 +95,7 @@ export default function BillingPage() {
         <Card className="p-6">
           <h2 className="font-display text-lg font-semibold">Payment method</h2>
           <p className="mt-1 text-sm text-muted">
-            Card details are handled by Stripe, never stored by Musterpass. Connected in the billing step of the roadmap.
+            Card details are handled by Stripe, never stored by Crewroll. Connected in the billing step of the roadmap.
           </p>
           <Button className="mt-4" variant="outline" disabled>
             Add card (coming with Stripe)

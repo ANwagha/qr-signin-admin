@@ -68,7 +68,7 @@ export default function RecordsPage() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `musterpass-records-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.download = `crewroll-records-${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
     URL.revokeObjectURL(url);
   }

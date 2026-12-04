@@ -1,8 +1,10 @@
-# Musterpass
+# Crewroll
 
-**Scan in. Clock in. Proven on site.** Musterpass is a QR clock-in and clock-out app for teams. Staff, contractors and visitors scan the poster at the entrance, take a selfie, pass a one-time location check, answer any forms the company has added, and are clocked in. Managers see who is in, hours worked, and anything flagged.
+**Scan in. Clock in. Proven on site.** Crewroll is a QR clock-in and clock-out app for teams. Staff, contractors and visitors scan the poster at the entrance, take a selfie, pass a one-time location check, answer any forms the company has added, and are clocked in. Managers see who is in, hours worked, and anything flagged.
 
 **Live demo:** https://musterpass.vercel.app (deploys automatically from `main`).
+
+**Name:** the product was called Musterpass until December 2026 and is now Crewroll. The web address, the Vercel project, the founding document's file name and the browser storage keys (`musterpass.*`) still use the old name; the storage keys stay that way so nobody is logged out or loses saved data.
 
 The product vision, privacy plan and roadmap live in the founding document: [`docs/Musterpass-Founding-Document.pdf`](docs/Musterpass-Founding-Document.pdf) (source: [`docs/founding/`](docs/founding/)).
 
@@ -51,7 +53,7 @@ Then open http://localhost:3000. Without a `.env.local` it runs in prototype mod
 
 ## Supabase
 
-One-time setup, done by whoever owns the Musterpass accounts:
+One-time setup, done by whoever owns the Crewroll accounts:
 
 1. **Create the project** at supabase.com → New project. Region: **Canada (Central)**. Save the database password in a password manager; the app doesn't need it.
 2. **Create the tables and security rules:** SQL Editor → New query → paste all of [`supabase/schema.sql`](supabase/schema.sql) → Run. It's safe to run again after it changes.
@@ -83,11 +85,11 @@ The app follows the device's light or dark setting, and a sun/moon switch in the
 
 ## Company branding
 
-Admin → Branding sets a company's logo, brand colour and a short welcome message. Workers see them on the clock-in screens and the gate posters; the admin dashboard stays in Musterpass colours. The main button text switches to black or white automatically, whichever is easier to read, and the page warns when a colour would blend into the light or dark background. The logo is shrunk to a PNG of at most 320 px and kept with the company (in this browser until Supabase).
+Admin → Branding sets a company's logo, brand colour and a short welcome message. Workers see them on the clock-in screens and the gate posters; the admin dashboard stays in Crewroll colours. The main button text switches to black or white automatically, whichever is easier to read, and the page warns when a colour would blend into the light or dark background. The logo is shrunk to a PNG of at most 320 px and kept with the company (in this browser until Supabase).
 
 ## Command center
 
-Log in → Admin login opens `/command`, for the Musterpass team. The whole page stays locked until the command key (`COMMAND_KEY`, below) is entered; it is kept only in that browser tab until it closes or **Lock** is pressed.
+Log in → Admin login opens `/command`, for the Crewroll team. The whole page stays locked until the command key (`COMMAND_KEY`, below) is entered; it is kept only in that browser tab until it closes or **Lock** is pressed.
 
 - **Versions:** every production deploy from Vercel, which one is live, and **Roll back** (puts the live site back to an earlier version for everyone). After a rollback Vercel stops releasing new pushes until you press **Undo** (or **Make live** on a newer version). On Vercel's Hobby plan you can only roll back one version.
 - **Tester bot:** clocks a worker in and out inside an on-page phone frame, then checks the dashboard and records. It runs on the demo company and restores this browser's data afterwards.

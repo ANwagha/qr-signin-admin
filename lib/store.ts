@@ -35,7 +35,7 @@ export type Company = {
   demo: boolean;
   /** True when this is a copy of a company saved in Supabase. */
   cloud?: boolean;
-  /** Logo, colour and welcome line for clock-in screens and posters. Missing = Musterpass defaults. */
+  /** Logo, colour and welcome line for clock-in screens and posters. Missing = Crewroll defaults. */
   brand?: Brand;
 };
 
@@ -103,6 +103,7 @@ export type State = {
 
 export const CONSENT_VERSION = "2026-11-v2";
 
+// Storage keys keep the old "musterpass" prefix on purpose: renaming them would log people out and drop saved data.
 const KEY = "musterpass.demo.v3"; // v3: general clock-in with company-built forms
 const CHANGE = "musterpass-change";
 

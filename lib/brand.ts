@@ -1,10 +1,10 @@
 import type { CSSProperties } from "react";
 
 // Company branding: a logo, a brand colour and a short welcome line. Workers see it on the
-// clock-in screens and the gate poster. The admin stays in Musterpass colours.
+// clock-in screens and the gate poster. The admin stays in Crewroll colours.
 
 export type Brand = {
-  /** Hex colour for the main buttons on clock-in screens. null = Musterpass volt. */
+  /** Hex colour for the main buttons on clock-in screens. null = Crewroll volt. */
   color: string | null;
   /** PNG data URL, at most 320px on its longest side. */
   logo: string | null;
@@ -20,7 +20,7 @@ export const WELCOME_MAX = 140;
 export const DEFAULT_BRAND: Brand = { color: null, logo: null, logoBg: "light", welcome: "" };
 
 export const BRAND_PRESETS = [
-  { name: "Musterpass volt", hex: "#c6f432" },
+  { name: "Crewroll volt", hex: "#c6f432" },
   { name: "Safety orange", hex: "#ff6a13" },
   { name: "Hi-vis yellow", hex: "#ffd400" },
   { name: "Signal blue", hex: "#1f5eff" },

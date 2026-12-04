@@ -33,7 +33,7 @@ export default function AdminShell({ children }: { children: ReactNode }) {
       <header className="no-print bg-ink text-bone">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-3">
           <div className="flex items-center gap-3">
-            <Link href="/" aria-label="Musterpass home">
+            <Link href="/" aria-label="Crewroll home">
               <Wordmark tone="bone" />
             </Link>
             {store?.company?.brand?.logo && <BrandLogo brand={store.company.brand} companyName={store.company.name} size="sm" />}

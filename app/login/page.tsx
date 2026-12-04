@@ -21,7 +21,7 @@ const OPTIONS = [
   {
     href: "/command",
     title: "Admin login",
-    who: "For the Musterpass team",
+    who: "For the Crewroll team",
     body: "The command center: the tester bot, site versions and rollbacks for every company.",
     icon: (
       <svg viewBox="0 0 24 24" className="size-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
@@ -36,7 +36,7 @@ export default function LoginPage() {
   return (
     <main className="flex min-h-dvh flex-col bg-bg px-6 pb-20 pt-6 text-fg">
       <header className="mx-auto w-full max-w-xl">
-        <Link href="/" aria-label="Musterpass home">
+        <Link href="/" aria-label="Crewroll home">
           <Wordmark tone="fg" />
         </Link>
       </header>
@@ -69,7 +69,7 @@ export default function LoginPage() {
           </p>
         )}
         <p className="mt-6 text-sm text-muted">
-          New to Musterpass?{" "}
+          New to Crewroll?{" "}
           <Link href="/signup" className="font-medium text-fg underline underline-offset-4">
             Start your free trial
           </Link>

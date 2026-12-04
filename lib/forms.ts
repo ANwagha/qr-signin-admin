@@ -199,4 +199,4 @@ export function starterForms(): FormDef[] {
 }
 
 export const CONSENT_TEXT =
-  "Musterpass records your name, a selfie, your location when you clock in and out, and any forms you fill in. Your employer can see them. Selfies are kept for 90 days; time and form records are kept as required by law. Location is never tracked during your shift.";
+  "Crewroll records your name, a selfie, your location when you clock in and out, and any forms you fill in. Your employer can see them. Selfies are kept for 90 days; time and form records are kept as required by law. Location is never tracked during your shift.";

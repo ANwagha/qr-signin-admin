@@ -1,4 +1,4 @@
-// Illustrations for the homepage carousel, drawn for Musterpass (no stock photos).
+// Illustrations for the homepage carousel, drawn for Crewroll (no stock photos).
 // Each slide is a self-contained colour block, so it reads the same in light and dark mode.
 // To use real photos later, give a slide an `image` instead of `art` (see HeroCarousel).
 

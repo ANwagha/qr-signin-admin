@@ -28,7 +28,7 @@ export default function Home() {
               <span className="text-accent-fg">Proven on site.</span>
             </h1>
             <p className="mt-6 max-w-2xl text-lg text-muted">
-              Musterpass replaces keycards and clipboards with one QR code.
+              Crewroll replaces keycards and clipboards with one QR code.
               Staff, contractors and visitors clock in on their own phones with
               a selfie and location check, answer any forms you add, and are
               done in under a minute. You get accurate hours, a live roster and

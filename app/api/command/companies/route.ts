@@ -16,7 +16,7 @@ type Row = {
   last_check_in: string | null;
 };
 
-// Every company on Musterpass, for the command center. Needs the command key.
+// Every company on Crewroll, for the command center. Needs the command key.
 export async function GET(request: Request) {
   const denied = requireKey(request);
   if (denied) return denied;

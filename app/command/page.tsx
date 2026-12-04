@@ -11,7 +11,7 @@ export default function CommandPage() {
       <header className="bg-ink text-bone">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
           <div className="flex items-center gap-3">
-            <Link href="/" aria-label="Musterpass home">
+            <Link href="/" aria-label="Crewroll home">
               <Wordmark tone="bone" />
             </Link>
             <span className="rounded-full bg-volt px-2.5 py-0.5 text-xs font-bold text-ink">Command center</span>

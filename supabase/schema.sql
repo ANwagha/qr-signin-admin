@@ -1,4 +1,4 @@
--- Musterpass database: tables, security rules and photo storage.
+-- Crewroll database: tables, security rules and photo storage.
 -- Paste this whole file into Supabase → SQL Editor → New query, then Run.
 -- Safe to run again after changes: it only creates what's missing and replaces functions and rules.
 --

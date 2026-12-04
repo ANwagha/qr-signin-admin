@@ -72,7 +72,7 @@ export default function CommandCenter() {
         <h1 className="font-display text-2xl font-bold">Set a command key first</h1>
         <p className="mt-2 text-sm text-muted">
           The command center stays locked until it has a key. In Vercel → musterpass → Settings → Environment Variables, add{" "}
-          <code className="font-mono font-semibold text-fg">COMMAND_KEY</code> as a secret, with a long phrase only the Musterpass team knows.
+          <code className="font-mono font-semibold text-fg">COMMAND_KEY</code> as a secret, with a long phrase only the Crewroll team knows.
           Then redeploy and come back.
         </p>
       </Card>
@@ -81,7 +81,7 @@ export default function CommandCenter() {
   if (gate === "locked")
     return (
       <Card className="mx-auto mt-10 max-w-md p-6">
-        <p className="text-sm text-muted">Musterpass team only</p>
+        <p className="text-sm text-muted">Crewroll team only</p>
         <h1 className="mt-1 font-display text-2xl font-bold">Unlock the command center</h1>
         <form className="mt-5 space-y-3" onSubmit={unlock}>
           <label htmlFor="command-gate-key" className="block text-sm font-medium">
@@ -136,7 +136,7 @@ function Unlocked({ onLock }: { onLock: () => void }) {
     <div className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <p className="text-sm text-muted">Musterpass team only</p>
+          <p className="text-sm text-muted">Crewroll team only</p>
           <h1 className="font-display text-3xl font-bold tracking-tight">Command center</h1>
         </div>
         <Button variant="outline" size="sm" onClick={onLock}>
@@ -467,7 +467,7 @@ function SetupNeeded({ missing, onRetry }: { missing: string[]; onRetry: () => v
       <p className="mt-1 text-sm text-muted">Add these in Vercel → your project → Settings → Environment Variables, then redeploy.</p>
       <ul className="mt-4 space-y-3 text-sm">
         {[
-          ["COMMAND_KEY", "A long secret phrase only the Musterpass team knows. It unlocks this page."],
+          ["COMMAND_KEY", "A long secret phrase only the Crewroll team knows. It unlocks this page."],
           ["VERCEL_TOKEN", "Vercel → Account Settings → Tokens → Create. Scope it to this project's team."],
           ["VERCEL_PROJECT_ID", "Project → Settings → General → Project ID."],
           ["VERCEL_TEAM_ID", "Only if the project is under a Vercel team (Team Settings → General)."],

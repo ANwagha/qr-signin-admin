@@ -13,7 +13,7 @@ export default function CompanyLoginPage() {
   return (
     <main className="flex min-h-dvh flex-col bg-bg px-6 pb-20 pt-6 text-fg">
       <header className="mx-auto flex w-full max-w-md items-center justify-between">
-        <Link href="/" aria-label="Musterpass home">
+        <Link href="/" aria-label="Crewroll home">
           <Wordmark tone="fg" />
         </Link>
         <Link href="/login" className="text-sm text-muted hover:text-fg">

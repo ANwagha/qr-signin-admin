@@ -3,7 +3,7 @@ import { createHash, timingSafeEqual } from "node:crypto";
 
 // Server-side helpers for the command center. Secrets come only from environment variables
 // (set in Vercel → Project → Settings → Environment Variables), never from the code:
-//   COMMAND_KEY        the key the Musterpass team types to unlock versions and rollback
+//   COMMAND_KEY        the key the Crewroll team types to unlock versions and rollback
 //   VERCEL_TOKEN       a Vercel access token that can manage this project
 //   VERCEL_PROJECT_ID  the project's ID (Project → Settings → General)
 //   VERCEL_TEAM_ID     only if the project belongs to a Vercel team

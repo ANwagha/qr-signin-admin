@@ -93,7 +93,7 @@ class Driver {
     for (const input of d.querySelectorAll<HTMLInputElement>("main input:not([type=file]):not([type=hidden])")) {
       if (input.value) continue;
       const label = (d.querySelector(`label[for="${CSS.escape(input.id)}"]`)?.textContent ?? "").toLowerCase();
-      const value = label.includes("name") ? BOT_NAME : label.includes("phone") ? "604-555-0199" : input.inputMode === "decimal" ? "5" : "Musterpass QA";
+      const value = label.includes("name") ? BOT_NAME : label.includes("phone") ? "604-555-0199" : input.inputMode === "decimal" ? "5" : "Crewroll QA";
       this.setValue(input, value);
       this.log(`Typed "${value}" into ${label || "a field"}`);
     }

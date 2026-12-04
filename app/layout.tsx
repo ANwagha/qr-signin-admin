@@ -14,7 +14,7 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: { default: "Musterpass", template: "%s · Musterpass" },
+  title: { default: "Crewroll", template: "%s · Crewroll" },
   description: "Scan in. Clock in. Proven on site. QR clock-in with selfie, location check and your own forms.",
 };
 

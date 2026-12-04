@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
-// The four homepage steps, each with a small looping animation drawn for Musterpass.
+// The four homepage steps, each with a small looping animation drawn for Crewroll.
 // Cards fade up as they scroll into view; the loops only run while the section is on screen.
 // Animation styles live in globals.css (the `hiw-` classes) and switch off for reduced motion.
 

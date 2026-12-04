@@ -141,7 +141,7 @@ export default function SignupWizard() {
     <main className="min-h-dvh bg-bg text-fg">
       <header className="bg-ink">
         <div className="mx-auto flex max-w-3xl items-center justify-between px-4 py-4">
-          <Link href="/" aria-label="Musterpass home">
+          <Link href="/" aria-label="Crewroll home">
             <Wordmark tone="bone" />
           </Link>
           <button onClick={exploreDemo} disabled={demoBusy} className="text-sm text-smoke hover:text-bone">

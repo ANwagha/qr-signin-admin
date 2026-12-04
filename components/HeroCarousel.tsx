@@ -38,7 +38,7 @@ export default function HeroCarousel() {
   return (
     <section
       aria-roledescription="carousel"
-      aria-label="How Musterpass works"
+      aria-label="How Crewroll works"
       className="relative w-full select-none"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
