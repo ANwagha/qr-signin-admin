@@ -4,9 +4,9 @@
 
 **Live demo:** https://musterpass.vercel.app (deploys automatically from `main`).
 
-**Name:** the product was called Musterpass until December 2026 and is now Crewroll. The web address, the Vercel project, the founding document's file name and the browser storage keys (`musterpass.*`) still use the old name; the storage keys stay that way so nobody is logged out or loses saved data.
+**Name:** the product was called Musterpass until December 2026 and is now Crewroll. The web address, the Vercel project and the browser storage keys (`musterpass.*`) still use the old name; the storage keys stay that way so nobody is logged out or loses saved data.
 
-The product vision, privacy plan and roadmap live in the founding document: [`docs/Musterpass-Founding-Document.pdf`](docs/Musterpass-Founding-Document.pdf) (source: [`docs/founding/`](docs/founding/)).
+The product vision, privacy plan and roadmap live in the founding document: [`docs/Crewroll-Founding-Document.pdf`](docs/Crewroll-Founding-Document.pdf) (source: [`docs/founding/`](docs/founding/)).
 
 ## Forms
 

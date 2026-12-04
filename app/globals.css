@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Crewroll "Electric" palette — see docs/Musterpass-Founding-Document.pdf, section 07.
+/* Crewroll "Electric" palette — see docs/Crewroll-Founding-Document.pdf, section 07.
    Fixed brand colours (ink, volt, bone, pop…) are for brand moments: the top bar, posters, the
    main action button. Everything else uses the theme roles below, which flip for dark mode.
    Rules: one volt element per screen; text on volt is ink; text on alert red is white; never volt text on a light background. */

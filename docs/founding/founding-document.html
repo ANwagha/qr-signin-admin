@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Musterpass · Founding document v0.4</title>
+<title>Crewroll · Founding document v0.5</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#141414;--volt:#C6F432;--bone:#F5F5F0;--pop:#CA2A30;--graphite:#2A2A2A;--smoke:#6B6B66;--olive:#4F6600;--line:#DDDDD3;--tint:#EAEAE1}
 @page{size:A4;margin:16mm 16mm 18mm;background:var(--bone);
-  @bottom-left{content:"Musterpass · Founding document v0.4 · November 2026";font:7.5pt Inter,sans-serif;color:#8A8A85}
+  @bottom-left{content:"Crewroll · Founding document v0.5 · December 2026";font:7.5pt Inter,sans-serif;color:#8A8A85}
   @bottom-right{content:counter(page) " / " counter(pages);font:7.5pt Inter,sans-serif;color:#8A8A85}}
 @page cover{margin:0;background:var(--ink);@bottom-left{content:none}@bottom-right{content:none}}
 *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -73,13 +73,13 @@ a{color:inherit}
 
 <!-- COVER -->
 <section class="cover">
-  <div class="wordmark"><span class="dot"></span>musterpass</div>
+  <div class="wordmark"><span class="dot"></span>crewroll</div>
   <h1>Scan in. Clock in.<br><span>Proven on site.</span></h1>
   <p class="sub">Founding document: how one QR scan at the entrance replaces paper sign-in sheets, time clocks and clipboard forms, and how that becomes a SaaS business.</p>
   <div class="quote">"Everyone on site: clocked in, verified and accounted for, with proof, the moment they arrive."</div>
   <div class="meta">
-    <div><b>Document</b>Founding document, version 0.4 (live product, company-built forms)</div>
-    <div><b>Date</b>November 2026</div>
+    <div><b>Document</b>Founding document, version 0.5 (new name: Crewroll; dashboard charts; go-to-market plan)</div>
+    <div><b>Date</b>December 2026</div>
     <div><b>Product status</b>Live at musterpass.vercel.app with company logins, a shared database and private photo storage. First real clock-in tested 24 November 2026</div>
   </div>
 </section>
@@ -89,7 +89,7 @@ a{color:inherit}
   <p class="eyebrow">Contents</p>
   <h2>In this document</h2>
   <ol class="toc">
-    <li><span class="n">00</span>At a glance, and what changed in version 0.4</li>
+    <li><span class="n">00</span>At a glance, and what changed in versions 0.5 and 0.4</li>
     <li><span class="n">01</span>System vision and product overview</li>
     <li><span class="n">02</span>Market opportunity</li>
     <li><span class="n">03</span>Commercial pitch, value matrix and pricing</li>
@@ -109,16 +109,25 @@ a{color:inherit}
 <section class="section">
   <p class="eyebrow">00 · Summary</p>
   <h2>At a glance</h2>
-  <p class="lead">Musterpass is a QR clock-in and clock-out app for teams. Everyone who arrives scans the poster at the entrance with their phone camera, takes a selfie, passes a one-time location check, answers any forms their company has added, and is clocked in. Managers see who is on site, the hours worked and anything flagged, with a timestamped, photo-backed record ready for payroll, audits or an emergency roll call.</p>
+  <p class="lead">Crewroll is a QR clock-in and clock-out app for teams. Everyone who arrives scans the poster at the entrance with their phone camera, takes a selfie, passes a one-time location check, answers any forms their company has added, and is clocked in. Managers see who is on site, the hours worked and anything flagged, with a timestamped, photo-backed record ready for payroll, audits or an emergency roll call.</p>
   <div class="pivot">
-    <h4>What changed in version 0.4</h4>
+    <h4>What changed in version 0.5 (December 2026)</h4>
+    <ul>
+      <li><strong>New name: Crewroll.</strong> It replaces Musterpass, which was too tied to construction and emergency musters for a general clock-in app. See section 07. The web address (musterpass.vercel.app) and the Vercel project keep the old name until crewroll.ca is registered.</li>
+      <li><strong>Dashboard charts:</strong> a Trends section with clock-ins per day (cleared and flagged), hours worked per day, who is on site today and hours by company, over 7, 14 or 30 days.</li>
+      <li><strong>A full go-to-market plan</strong> with pricing, channels, a 90-day launch plan from 7 December 2026 and targets: 10 companies using it daily and 3 paying. Section 06 summarises it.</li>
+      <li><strong>Short videos:</strong> five 28-second scripts for LinkedIn, Instagram and YouTube Shorts, using real screens from the app.</li>
+    </ul>
+  </div>
+  <div class="pivot">
+    <h4>What changed in version 0.4 (November 2026)</h4>
     <ul>
       <li><strong>Back to a general clock-in app.</strong> Clocking in is the product again; safety is one strong use of it, not the whole product. The six industry templates and the industry step at sign-up are gone.</li>
       <li><strong>Each company builds its own forms</strong> (or none, for a plain time clock), starting from a library of six ready-made forms. See section 01.</li>
       <li><strong>It's live.</strong> Company sign-up and login, a shared Supabase database, server-checked clock-ins and private photo storage run on musterpass.vercel.app.</li>
       <li><strong>Company branding:</strong> each company's logo, colour and welcome line on its clock-in screens and posters.</li>
       <li><strong>Light and dark mode,</strong> and alerts are now red (#CA2A30, white text) instead of pink.</li>
-      <li><strong>A command center</strong> for the Musterpass team: every company, a tester bot, and one-click rollback of the live site.</li>
+      <li><strong>A command center</strong> for the Crewroll team: every company, a tester bot, and one-click rollback of the live site.</li>
       <li><strong>A new homepage</strong> with an illustrated card carousel, animated how-it-works steps, Log in, and a "Try it out" demo.</li>
     </ul>
   </div>
@@ -128,13 +137,13 @@ a{color:inherit}
     <div class="card"><h4>For managers</h4>Live list of who is clocked in, hours worked, flagged answers and selfies to review, updating by itself. Records and a payroll CSV in one click.</div>
   </div>
   <h3>Where we start</h3>
-  <p><strong>Construction and trades in British Columbia</strong> stay the first market: sites with walk-on subcontractors, safety forms and emergency musters get the most from proof at the gate. Because forms are built by each company, warehouses, kitchens, cleaning crews and any other team can use Musterpass from day one.</p>
+  <p><strong>Construction and trades in British Columbia</strong> stay the first market: sites with walk-on subcontractors, safety forms and emergency musters get the most from proof at the gate. Because forms are built by each company, warehouses, kitchens, cleaning crews and any other team can use Crewroll from day one.</p>
 </section>
 
 <!-- 01 VISION -->
 <section class="section">
   <p class="eyebrow">01 · System vision and product overview</p>
-  <h2>Why Musterpass exists</h2>
+  <h2>Why Crewroll exists</h2>
   <h3>Mission</h3>
   <p>Make it faster to do safety right than to skip it, and give every company proof that it did.</p>
   <h3>Vision</h3>
@@ -169,8 +178,8 @@ a{color:inherit}
     <tr><td><strong>Records</strong></td><td>Managers</td><td>Every clock-in with hours, answers, photos (with hashes) and signatures; CSV for payroll; print</td></tr>
     <tr><td><strong>Branding</strong></td><td>Company admins</td><td>Logo, brand colour (with automatic readable text and contrast warnings) and a welcome line for clock-in screens and posters</td></tr>
     <tr><td><strong>Billing</strong></td><td>Company owner</td><td>Plan and trial. Linked in the homepage header</td></tr>
-    <tr><td><strong>Log in</strong></td><td>Companies; the Musterpass team</td><td>Company login (email and password, with reset) or Admin login to the command center</td></tr>
-    <tr><td><strong>Command center</strong></td><td>Musterpass team only</td><td>Every company and its activity; tester bot; live-site versions with rollback</td></tr>
+    <tr><td><strong>Log in</strong></td><td>Companies; the Crewroll team</td><td>Company login (email and password, with reset) or Admin login to the command center</td></tr>
+    <tr><td><strong>Command center</strong></td><td>Crewroll team only</td><td>Every company and its activity; tester bot; live-site versions with rollback</td></tr>
   </table>
   <h3>Core capabilities</h3>
   <ol>
@@ -217,7 +226,7 @@ a{color:inherit}
 <section class="section">
   <p class="eyebrow">01 · Forms</p>
   <h2>Forms each company builds</h2>
-  <p>Every team checks different things, so Musterpass doesn't guess by industry. Each company builds its own clock-in and clock-out forms on the Forms page, or turns them all off for a plain time clock. Forms run in order after the location check; any answer that matches an alert rule is flagged for the supervisor on the dashboard.</p>
+  <p>Every team checks different things, so Crewroll doesn't guess by industry. Each company builds its own clock-in and clock-out forms on the Forms page, or turns them all off for a plain time clock. Forms run in order after the location check; any answer that matches an alert rule is flagged for the supervisor on the dashboard.</p>
   <div class="cards c3">
     <div class="card"><h4>Question types</h4>Yes/no · pick one · pick any · short answer · number (with a +/− button, since phone keypads lack a minus) · photo (camera only).</div>
     <div class="card"><h4>Rules</h4>Any question can be required, and can alert the supervisor on certain answers (for example "No" to "Fit for work?", or a number out of range). A form can ask for a signature.</div>
@@ -339,7 +348,7 @@ flowchart TD
   <h2>Proof, the moment they arrive</h2>
   <div class="callout">Replace the clipboard at the gate with one QR code. Everyone on site clocks in from their own phone, takes a selfie, answers your forms with photo evidence, and signs. You see who's on site and cleared to work, and you have <strong>proof that stands up</strong> when it matters.</div>
   <table>
-    <tr><th style="width:17%">Stakeholder</th><th style="width:27%">Pain today</th><th style="width:31%">What Musterpass gives them</th><th>Proof point</th></tr>
+    <tr><th style="width:17%">Stakeholder</th><th style="width:27%">Pain today</th><th style="width:31%">What Crewroll gives them</th><th>Proof point</th></tr>
     <tr><td><strong>Owner / buyer</strong></td><td>Liability and insurance exposure from missing records</td><td>Complete, signed, photo-backed records for every day on every site</td><td>Records available within minutes of an incident</td></tr>
     <tr><td><strong>Safety or operations manager</strong></td><td>Chasing clipboards; typing up forms; COR audit prep</td><td>Forms arrive instantly; one-click exports; flagged hazards</td><td>Hours per week saved; audit prep time</td></tr>
     <tr><td><strong>Site supervisor</strong></td><td>Not knowing who's on site; collecting signatures</td><td>Live roster, muster list, alerts, countersign on phone</td><td>Time to account for everyone in a drill</td></tr>
@@ -359,7 +368,7 @@ flowchart TD
 <!-- 04 COMPETITION -->
 <section class="section">
   <p class="eyebrow">04 · Competitive advantages</p>
-  <h2>Where Musterpass fits</h2>
+  <h2>Where Crewroll fits</h2>
   <div class="note"><strong>Honest view:</strong> digital safety forms are not new. SiteDocs, SafetyCulture, HammerTech and others offer them. We win on speed at the gate, photo evidence by default, and pricing that welcomes subcontractors, not on having more features.</div>
   <table>
     <tr><th style="width:19%">Competitor</th><th style="width:33%">What it does well</th><th>Where we're different</th></tr>
@@ -370,7 +379,7 @@ flowchart TD
     <tr><td><strong>Time clocks</strong> (Jibble, Connecteam, Buddy Punch)</td><td>GPS and photo clock-in for hourly teams</td><td>We add the safety form and evidence, which is what construction buyers pay for</td></tr>
     <tr><td><strong>Paper and clipboards</strong></td><td>Free and familiar</td><td>Late, lossy and weak as evidence</td></tr>
   </table>
-  <h3>Musterpass's edge</h3>
+  <h3>Crewroll's edge</h3>
   <table>
     <tr><th style="width:30%">Advantage</th><th style="width:44%">Why it matters</th><th>Defensibility</th></tr>
     <tr><td><strong>One scan does everything</strong></td><td>Clock-in, identity, location, forms and sign-off in about a minute</td><td>Medium; it's in the product design</td></tr>
@@ -386,7 +395,7 @@ flowchart TD
 <!-- 05 ICP -->
 <section class="section">
   <p class="eyebrow">05 · Ideal customer profile and target audience</p>
-  <h2>Who Musterpass is for</h2>
+  <h2>Who Crewroll is for</h2>
   <table>
     <tr><th style="width:24%">Primary ICP</th><th>Construction, starting in BC</th></tr>
     <tr><td><strong>Company</strong></td><td>General contractors and trade contractors with 10–250 workers and 1–10 active sites</td></tr>
@@ -416,11 +425,11 @@ flowchart TD
   <p class="eyebrow">06 · Go-to-market strategy</p>
   <h2>Start on BC sites, spread through subs</h2>
   <ol>
-    <li><strong>Founder-led pilots (months 0–3):</strong> 5–10 BC contractors, one site each, free in exchange for feedback and a case study.</li>
+    <li><strong>Founder-led pilots (months 0–3):</strong> 10 BC contractors, one site each: free for 6 weeks, then 50% off the first year, in exchange for weekly feedback, a logo on the website and a case study. Pilots start in January, after the holiday shutdown.</li>
     <li><strong>Safety consultants and COR advisors:</strong> they set up safety programs for many contractors and can recommend us.</li>
     <li><strong>Industry associations and events:</strong> construction safety associations, trade shows, toolbox-talk content.</li>
     <li><strong>Self-serve trial:</strong> sign up, print a poster and see the first clock-in within 15 minutes. "Try it out" on the homepage shows the demo without signing up.</li>
-    <li><strong>Our own demo video:</strong> scripted from the Northshore Builders example and recorded from the real app. We study how competitors present themselves, but never copy their videos or materials.</li>
+    <li><strong>Short videos:</strong> five 28-second clips (three AI-generated film shots and an end card), each showing one moment, with real screens from the app. We study how competitors present themselves, but never copy their videos or materials.</li>
     <li><strong>Food service (later):</strong> with one restaurant group as a design partner, grow the kitchen forms in the library (temperature logs, opening and closing checks).</li>
   </ol>
   <h3>Built-in growth</h3>
@@ -429,6 +438,8 @@ flowchart TD
     <div class="card"><h4>The poster is the ad</h4>Every gate poster carries the brand and a "get this for your company" link.</div>
     <div class="card"><h4>Records sell the product</h4>Every clean export shown to an auditor or insurer demonstrates the value to people who influence buying decisions.</div>
   </div>
+  <h3>The 90-day plan</h3>
+  <p>The full go-to-market plan (December 2026) sets the goal for 7 December 2026 to 12 March 2027: <strong>10 companies using Crewroll every working day, and 3 of them paying</strong> by the end of February. Prices to test: Crew at about $149 CAD a month for one site and Company at about $399 CAD a month for up to 10 sites, with unlimited people on every plan and a 30-day free trial.</p>
   <p><strong>Early metrics:</strong> time from sign-up to first clock-in, check-ins per site per day, share of check-ins with all required photos, subcontractor share of check-ins, trial-to-paid conversion.</p>
 </section>
 
@@ -450,7 +461,7 @@ flowchart TD
   </div>
   <p class="small">Rules: one volt element per screen, ink text on volt, never volt on bone, white text on red. Red text on light backgrounds is #CA2A30; on dark it is #FF6369. All text meets 4.5:1 contrast.</p>
   <h3>Light and dark, and the company's own brand</h3>
-  <p>Every page follows the phone's light or dark setting, with a switch in the bottom-right corner (Auto, Light, Dark). Printing always uses light colours. On clock-in screens and posters, a company can swap in its <strong>logo, brand colour and welcome line</strong>; Musterpass picks black or white button text automatically and warns if a colour would be hard to read. The dashboard stays in Musterpass colours.</p>
+  <p>Every page follows the phone's light or dark setting, with a switch in the bottom-right corner (Auto, Light, Dark). Printing always uses light colours. On clock-in screens and posters, a company can swap in its <strong>logo, brand colour and welcome line</strong>; Crewroll picks black or white button text automatically and warns if a colour would be hard to read. The dashboard stays in Crewroll colours.</p>
   <h3>Voice on site</h3>
   <table>
     <tr><th style="width:42%">Instead of</th><th>We say</th></tr>
@@ -466,20 +477,20 @@ flowchart TD
 
 <section class="section">
   <p class="eyebrow">07 · Naming</p>
-  <h2>Our name: Musterpass</h2>
-  <p>"Tock" was a clock name, and it clashes with the Tock restaurant-reservation platform. The new name should say presence, safety or the site. The shortlist below was checked on 13 November 2026: the exact <strong>.com and .ca are both unregistered</strong>. Short words like site-, crew-, safe- and gate- names are all taken.</p>
+  <h2>Our name: Crewroll</h2>
+  <p>Crewroll joins "crew" and "roll call": everyone on the crew is counted in and out. It says what the product does for any team, not only construction, and it's easy to say and spell on a noisy site.</p>
+  <p>The product was first called Tock, a clock name that clashed with the Tock restaurant-reservation platform. Musterpass (November 2026) named the emergency muster, which suited construction safety. Once the product became a general clock-in app with company-built forms, "muster" was unfamiliar to kitchens, warehouses and cleaning crews, so a new shortlist was checked on 4 December 2026.</p>
   <table>
-    <tr><th style="width:24%">Name</th><th>Idea</th><th style="width:22%">Works for food too?</th></tr>
-    <tr><td><strong>Musterpass</strong></td><td>"Muster" is the roll call at the emergency assembly point; a pass means you're cleared. Safety and presence in one word</td><td>Yes (fire musters everywhere)</td></tr>
-    <tr><td><strong>Mustercheck</strong></td><td>Same root, more literal: the check at the muster</td><td>Yes</td></tr>
-    <tr><td><strong>Hazardpass</strong></td><td>You've assessed the hazards and you're cleared to work</td><td>Yes</td></tr>
-    <tr><td><strong>Hardhatin</strong></td><td>"Hard hat in": checking in, construction-style. Friendly and memorable</td><td>Weak (construction-specific)</td></tr>
-    <tr><td><strong>Hivispass</strong></td><td>Hi-vis plus pass; ties directly to the volt colour</td><td>Weak</td></tr>
-    <tr><td><strong>Tailgatecheck</strong></td><td>A "tailgate meeting" is the daily safety talk at the truck</td><td>Weak</td></tr>
-    <tr><td><strong>Toolboxsign</strong></td><td>"Toolbox talks" are the short daily safety briefings crews sign</td><td>Weak</td></tr>
+    <tr><th style="width:18%">Name</th><th>Idea</th><th style="width:30%">Domains free on 4 Dec 2026</th></tr>
+    <tr><td><strong>Crewroll</strong></td><td>Roll call for your crew: who's in, who's out. No clashing product found</td><td>crewroll.ca, getcrewroll.com, crewrollapp.com (crewroll.com is taken)</td></tr>
+    <tr><td><strong>Gateroll</strong></td><td>Roll call at the gate. Strong for sites and yards, less natural for kitchens</td><td>gateroll.ca, getgateroll.com</td></tr>
+    <tr><td><strong>Clocksure</strong></td><td>Clock-ins you can be sure of. Says less about proof or safety</td><td>clocksure.ca, getclocksure.com</td></tr>
+    <tr><td><strong>Proofpass</strong></td><td>A pass that proves you were there. Close to identity apps</td><td>proofpass.ca, useproofpass.com</td></tr>
+    <tr><td><strong>Onroll</strong></td><td>You're on the roll. The meaning is less obvious</td><td>onroll.ca, tryonroll.com</td></tr>
+    <tr><td><strong>Mustercheck</strong></td><td>The check at the muster. Too close to MusterHQ, Musterd and other "muster" products</td><td>mustercheck.com</td></tr>
   </table>
-  <div class="callout"><strong>Decision: Musterpass.</strong> It works for construction and food, it names the safety moment and the clearance, and both domains were free. Next steps: register musterpass.com and musterpass.ca, and run a trademark search (CIPO and USPTO) before using it publicly.</div>
-  <p class="small muted">Earlier, clock-focused shortlists (Qtock, Qtap, Klok, Presente) are retired because the product is no longer only a clock.</p>
+  <div class="callout"><strong>Decision: Crewroll</strong> (4 December 2026). Next steps: register crewroll.ca and getcrewroll.com, run a trademark search (CIPO and USPTO) before printing posters or publishing videos, and point the domain at the live site.</div>
+  <p class="small muted">The app's text was renamed in December 2026. The browser storage keys keep the <code>musterpass.*</code> prefix on purpose, so nobody is logged out or loses saved data. Earlier shortlists (Qtock, Qtap, Klok, Presente, Hazardpass, Hardhatin) are retired.</p>
 </section>
 
 <!-- 08 TECH -->
@@ -560,7 +571,7 @@ check_ins  (id, company_id, site_id, person_id, in_at, out_at, selfie, presence,
       <li>Later: <code>STRIPE_SECRET_KEY</code>, <code>STRIPE_WEBHOOK_SECRET</code>, <code>QR_TOKEN_SECRET</code>, <code>ANTHROPIC_API_KEY</code></li></ul></li>
     <li><strong>Preview deployments should use a separate staging Supabase project,</strong> never production data (today there is one project; split before real customers).</li>
     <li><strong>Function region:</strong> choose the Vercel region closest to Supabase's Canada (Central) region. If a contract requires that data never leaves Canada, confirm whether that's possible on our Vercel plan before signing.</li>
-    <li><strong>Custom domain</strong> (musterpass.com, once registered) (<code>app.musterpass.com</code>); HTTPS is automatic.</li>
+    <li><strong>Custom domain:</strong> crewroll.ca once registered (for example <code>app.crewroll.ca</code>); HTTPS is automatic.</li>
   </ol>
   <h3>Why it matters now</h3>
   <ul>
@@ -589,18 +600,19 @@ check_ins  (id, company_id, site_id, person_id, in_at, out_at, selfie, presence,
     <tr><td><strong>Look and feel</strong></td><td>Light and dark mode; alert red; company branding; homepage carousel and animated steps</td><td><span class="badge done">Done</span></td></tr>
     <tr><td><strong>Log in and command center</strong></td><td>Company and admin login; Try it out demo; tester bot; versions and rollback; every company listed</td><td><span class="badge done">Done</span></td></tr>
     <tr><td><strong>Supabase</strong></td><td>Shared database with row level security, owner sign-up and login, server-checked clock-ins, private photo storage, live dashboard. First real clock-in on 24 November 2026</td><td><span class="badge done">Done</span></td></tr>
+    <tr><td><strong>Dashboard charts and new name</strong></td><td>Trends on the dashboard (clock-ins, hours, on site today, hours by company); renamed to Crewroll</td><td><span class="badge done">Done</span></td></tr>
     <tr><td><strong>1. Production in Canada</strong></td><td>Supabase project in Canada (Central); separate staging project for previews; custom SMTP for sign-up emails; backups</td><td><span class="badge next">Next</span></td></tr>
     <tr><td><strong>2. SaaS onboarding</strong></td><td>Invite emails; more logins per company with roles (owner, manager, supervisor); subcontractor companies linked by invite; MFA for admins</td><td><span class="badge">Then</span></td></tr>
     <tr><td><strong>3. Trust</strong></td><td>Location checked on the server and short-lived QR tokens; append-only audit log; selfie retention and automatic deletion; PDF exports; save offline and send later</td><td><span class="badge">Then</span></td></tr>
     <tr><td><strong>4. Billing</strong></td><td>Stripe subscriptions per company, trial ending, plans, customer portal, invoices</td><td><span class="badge">Then</span></td></tr>
-    <tr><td><strong>5. Forms with Claude</strong></td><td>"Tailor my forms with Claude" and turning a photo of a paper form into a Musterpass form (needs a Claude API key)</td><td><span class="badge">Later</span></td></tr>
+    <tr><td><strong>5. Forms with Claude</strong></td><td>"Tailor my forms with Claude" and turning a photo of a paper form into a Crewroll form (needs a Claude API key)</td><td><span class="badge">Later</span></td></tr>
     <tr><td><strong>Future</strong></td><td>Face matching (only after legal review); proximity prompts; native phone wrapper; payroll integrations</td><td><span class="badge">Future</span></td></tr>
   </table>
   <div class="cards c2">
     <div class="card"><h4>Deliberately not in the first version</h4><ul>
       <li>Automatic face matching</li><li>Native phone apps</li><li>Scheduling and payroll processing</li><li>Project management features</li></ul></div>
     <div class="card"><h4>Before the first paid customer</h4><ul>
-      <li>Production Supabase in Canada with backups, and a separate staging project</li><li>Privacy policy, terms and consent wording reviewed by a lawyer</li><li>Retention periods confirmed</li><li>musterpass.com and .ca registered, trademark search done</li><li>Stripe billing live</li></ul></div>
+      <li>Production Supabase in Canada with backups, and a separate staging project</li><li>Privacy policy, terms and consent wording reviewed by a lawyer</li><li>Retention periods confirmed</li><li>crewroll.ca and getcrewroll.com registered, trademark search done</li><li>Stripe billing live</li></ul></div>
   </div>
 </section>
 
@@ -621,7 +633,7 @@ check_ins  (id, company_id, site_id, person_id, in_at, out_at, selfie, presence,
   </table>
   <h3>Open questions</h3>
   <ul>
-    <li>Register musterpass.com and .ca, and run the trademark search</li>
+    <li>Register crewroll.ca and getcrewroll.com, and run the trademark search</li>
     <li>Retention periods for selfies and safety records (legal advice)</li>
     <li>Pricing levels, tested with pilot customers</li>
     <li>Which payroll export formats pilots need</li>
@@ -635,7 +647,7 @@ check_ins  (id, company_id, site_id, person_id, in_at, out_at, selfie, presence,
   <p class="eyebrow">10 · Development prompt and instructions for Claude</p>
   <h2>Instructions for Claude</h2>
   <p>Paste this into a Claude Code session (or keep it as <code>CLAUDE.md</code>) when working on the product.</p>
-<pre>You are working on Musterpass, a QR clock-in and clock-out SaaS (repo: qr-signin-admin,
+<pre>You are working on Crewroll, a QR clock-in and clock-out SaaS (repo: qr-signin-admin,
 fork ANwagha/qr-signin-admin; never target the upstream repo). Read README.md and
 docs/founding/founding-document.html first. They are the source of truth.
 
@@ -685,7 +697,7 @@ When unsure about product decisions, check the founding document. If it doesn't 
     <tr><td><strong>Public</strong></td><td><code>/</code> homepage (Log in, Billing, Try it out), <code>/signup</code>, <code>/login</code>, <code>/login/company</code>, <code>/login/reset</code></td><td>Privacy and terms pages</td></tr>
     <tr><td><strong>On site</strong></td><td><code>/s/[site]</code> clock-in and clock-out, visitor sign-in (old <code>/scan/…</code> links redirect)</td><td>"My records" for workers</td></tr>
     <tr><td><strong>Company</strong></td><td><code>/admin</code> dashboard, Sites, People, Forms, Records, Branding, Billing</td><td>Team logins and roles; subcontractor companies</td></tr>
-    <tr><td><strong>Musterpass team</strong></td><td><code>/command</code>: Versions, Tester bot, Companies</td><td>Support tools</td></tr>
+    <tr><td><strong>Crewroll team</strong></td><td><code>/command</code>: Versions, Tester bot, Companies</td><td>Support tools</td></tr>
   </table>
   <h3>Glossary</h3>
   <table>
