@@ -24,7 +24,7 @@ The demo company (Northshore Builders) always stays in the browser, in both mode
 | `/` | Landing page (Log in and Billing links in the header, Try it out menu) |
 | `/signup` | Company sign-up: company and owner → first site → invite team → ready (poster) |
 | `/s/[site]` | Clock-in on a phone: who are you + consent → selfie → location check → the company's clock-in forms (signature if a form asks for one), or a visitor form. Scan again to clock out and answer any clock-out forms |
-| `/admin` | Dashboard: clocked in now, hours worked today, review queue (selfie review, countersign), flagged answers, printable emergency list |
+| `/admin` | Dashboard: clocked in now, hours worked today, review queue (selfie review, countersign), flagged answers, printable emergency list, and trend charts for the last 7, 14 or 30 days (clock-ins per day, hours per day, who was on site through today, hours by company), each with a table view |
 | `/admin/sites` | Sites, boundaries and printable gate posters |
 | `/admin/people` | Everyone who has checked in, subcontractor companies, dashboard invites |
 | `/admin/forms` | Form builder: create, edit, reorder, turn on or off, or add from the library |
@@ -32,7 +32,7 @@ The demo company (Northshore Builders) always stays in the browser, in both mode
 | `/admin/billing` | Per-company plans and trial (and **Reset demo** for browser-only data) |
 | `/login`, `/login/company`, `/login/reset` | Choose company or admin login; email and password log in; choose a new password from a reset email |
 
-**Try it fast:** open `/signup` and click **Explore the demo instead** to load Northshore Builders, a made-up company with clock-ins already in it. Then clock in yourself at `/s/lonsdale-tower`.
+**Try it fast:** open `/signup` and click **Explore the demo instead** to load Northshore Builders, a made-up company with clock-ins already in it. The demo comes with four weeks of past shifts so the dashboard charts have something to show. Then clock in yourself at `/s/lonsdale-tower`.
 
 ### Limits for now
 - In prototype mode: one company per browser; data isn't shared between devices.

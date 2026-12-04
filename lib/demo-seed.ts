@@ -106,6 +106,7 @@ export async function loadDemo() {
     },
   ];
   people.push(person("Tom Nguyen", "Northshore Builders", "worker"));
+  checkIns.push(...(await history(now, [sup, jas, leo, dana, ana, people[people.length - 1]], { fit, ppe, end, sig, ok, owner })));
 
   update(() => ({
     ...EMPTY,
@@ -126,4 +127,53 @@ export async function loadDemo() {
     checkIns,
     me: null,
   }));
+}
+
+/**
+ * Four weeks of finished shifts before today, so the dashboard charts have something to show.
+ * Weekdays have most of the crew, Saturdays a few, Sundays nobody. All past records are already
+ * reviewed and countersigned, so they don't fill the review queue. Seeded, so every load matches.
+ */
+async function history(
+  now: number,
+  crew: Person[],
+  ctx: { fit: FormDef; ppe: FormDef; end: FormDef; sig: string; ok: CheckIn["presence"]; owner: Person },
+): Promise<CheckIn[]> {
+  let seed = 7;
+  const rand = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
+  const selfies = await Promise.all(crew.map((p, i) => makePhoto("identity", "Selfie", placeholderImage(initials(p.name), COLORS[i % COLORS.length]))));
+  const ppePhoto = await makePhoto("compliance", "Photo of your PPE", placeholderImage("PPE (demo)", "#2A2A2A", "#F5F5F0"));
+  const out: CheckIn[] = [];
+  const today = new Date(now);
+  for (let daysAgo = 28; daysAgo >= 1; daysAgo--) {
+    const day = new Date(today.getFullYear(), today.getMonth(), today.getDate() - daysAgo);
+    const weekday = day.getDay();
+    if (weekday === 0) continue;
+    crew.forEach((p, i) => {
+      if (weekday === 6 ? i > 2 || rand() < 0.3 : rand() < 0.12) return; // days off
+      const start = day.getTime() + (6.5 * 60 + Math.round(rand() * 75)) * 60_000; // 6:30–7:45
+      const len = (weekday === 6 ? 5 : 8) * 60 + Math.round(rand() * 120 - 30); // minutes
+      const roll = rand();
+      const site = SITES[p.id === "p-dana" || (p.id === "p-ana" && roll > 0.6) ? 1 : 0];
+      const unfit = roll < 0.04;
+      const far = roll > 0.96;
+      const signedAt = new Date(start + 30 * 60_000).toISOString();
+      out.push({
+        id: uid(),
+        siteId: site.id,
+        personId: p.id,
+        inAt: new Date(start).toISOString(),
+        outAt: new Date(start + len * 60_000).toISOString(),
+        selfie: selfies[i],
+        presence: far ? { status: "flagged", distanceM: 2400, accuracyM: 30, reason: `2.4 km from ${site.name}` } : ctx.ok,
+        forms: [answer(ctx.fit, unfit ? { "Are you fit": false } : {}), answer(ctx.ppe, {}, [ppePhoto.id])],
+        outForms: [answer(ctx.end)],
+        visitor: null,
+        photos: [ppePhoto],
+        signature: ctx.sig,
+        review: { selfie: "approved", countersignedAt: signedAt, countersignedBy: ctx.owner.name },
+      });
+    });
+  }
+  return out;
 }

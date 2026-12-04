@@ -22,6 +22,8 @@
   --color-line: var(--line);
   --color-alert: var(--alert);
   --color-accent-fg: var(--accent-fg);
+  --color-series: var(--series);
+  --color-series-flag: var(--series-flag);
 
   /* Company brand colour for the main button on clock-in screens. Defaults to volt with ink text;
      a company's colour is set with brandStyle() (lib/brand.ts), which also picks black or white text. */
@@ -43,6 +45,9 @@
   --line: #dddcd3;
   --alert: #ca2a30;
   --accent-fg: #4f6600;
+  /* Dashboard charts: checked with the dataviz palette validator in both modes. */
+  --series: #257de0;
+  --series-flag: #ca2a30;
 }
 
 /* Dark: follows the device unless the person picked Light, or forced with data-theme="dark".
@@ -58,6 +63,8 @@
     --line: #3a3a38;
     --alert: #ff6369;
     --accent-fg: #c6f432;
+    --series: #338ced;
+    --series-flag: #eb6263;
   }
 }
 
@@ -71,6 +78,8 @@
   --line: #3a3a38;
   --alert: #ff6369;
   --accent-fg: #c6f432;
+  --series: #338ced;
+  --series-flag: #eb6263;
 }
 
 html {

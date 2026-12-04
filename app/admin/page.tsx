@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import DashboardCharts from "@/components/DashboardCharts";
 import RecordDetail, { personFor, SelfieReview } from "@/components/RecordDetail";
 import { Button, Card, PageHeader, Pill } from "@/components/ui";
 import { countersign, flagsFor, hoursWorked, isToday, needsCountersign, needsReview, roleLabel, useStore, type CheckIn } from "@/lib/store";
@@ -146,6 +147,7 @@ export default function Dashboard() {
         <RosterTable s={s} rows={onSite} siteName={siteName} onOpen={setOpenId} />
       </Card>
 
+      {s.checkIns.length > 0 && <DashboardCharts s={s} now={now} siteId={siteId} />}
 
       {open && <RecordDetail s={s} c={open} onClose={() => setOpenId(null)} />}
     </div>
